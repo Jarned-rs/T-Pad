@@ -33,4 +33,12 @@ PCB:
 <img width="941" height="615" alt="image" src="https://github.com/user-attachments/assets/8bff5954-e3d1-4da2-9cec-07dbab2783e8" />
 
 # BOM
-[BOM for the project](bom.csv)
+| Part | What it's for | Qty | Unit | Total | Vendor |
+|---|---|---|---|---|---|
+| PCB | The main board (Note: $5 coupon added which makes it $0) | 1 | $0.10 | $0.10 | PCBWay |
+| BME280 | Temperature and Humidity Sensor | 1 | $4.70 | $4.70 | AliExpress |
+| RP2040 | The main microcontroller | 1 | $4.24 | $4.24 | AliExpress |
+| INA 219 | Power Supply Sensor | 1 | $1.34 | $1.34 | AliExpress |
+| BH1750 | Light intensity sensor | 1 | $1.47 | $1.47 | AliExpress |
+| BMI 270 | Accelerometer/Gyroscope | 1 | $4.53 | $4.53 | AliExpress |
+
