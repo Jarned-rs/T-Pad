@@ -4,15 +4,14 @@
 
 # How it works
 - The board's brain is a RP2040 Zero that will then send info back to the computer via USB. The board features the following:
-  -   A BME280 to track temperature and humidity
+  -   A BMP180 to track pressure and temperature
   -   A RP2040 as the brain
-  -   An INA 219 to track voltage supply
+  -   An INA 219 to track voltage supply when the Vin and Vout are connected to another circuit
   -   BH1750 to track light intensity
-  -   A BMI 270 as a gyroscope and accelerometer
+  -   A GY-521 as a gyroscope and accelerometer
 
 # The code
 - The code is a basic python script that collects the data and dumps it as a JSON file
-- The code also uses a modified BMI270 driver adapted by both AI and I to work with CircuitPython
 - The javascript attached to the website then interprets the JSON sent from the python code
 - This info is then sent to the dashboard
 NOTE: the data in the site is example data
@@ -29,10 +28,10 @@ And then you have a fully functioning T-PAD
 
 # Photos
 Schematic:
-<img width="2191" height="1225" alt="image" src="https://github.com/user-attachments/assets/36f65ffd-ce72-48c6-93a3-255ff315f49b" />
+<img width="1349" height="763" alt="image" src="https://github.com/user-attachments/assets/a01e956d-a38a-4fe3-ad73-150792fcaa12" />
 
 PCB:
-<img width="941" height="615" alt="image" src="https://github.com/user-attachments/assets/8bff5954-e3d1-4da2-9cec-07dbab2783e8" />
+<img width="1025" height="610" alt="image" src="https://github.com/user-attachments/assets/b8af89d7-9e6d-4ae0-b5c2-0f4c110356cf" />
 
 # BOM
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
