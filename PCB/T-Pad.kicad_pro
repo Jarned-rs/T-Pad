@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -648,7 +648,7 @@
         "uuid": "8179d585-1940-465b-94c2-b464389a599d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG2,J1-4",
     "variants": []
   },
   "sheets": [
