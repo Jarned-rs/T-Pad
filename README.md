@@ -35,12 +35,14 @@ PCB:
 <img width="941" height="615" alt="image" src="https://github.com/user-attachments/assets/8bff5954-e3d1-4da2-9cec-07dbab2783e8" />
 
 # BOM
-| Part | What it's for | Qty | Unit | Total | Vendor |
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |---|---|---|---|---|---|
-| PCB | The main board (Note: $5 coupon added which makes it $0) | 1 | $0.10 | $0.10 | PCBWay |
-| BME280 | Temperature and Humidity Sensor | 1 | $4.70 | $4.70 | AliExpress |
-| RP2040 | The main microcontroller | 1 | $4.24 | $4.24 | AliExpress |
-| INA 219 | Power Supply Sensor | 1 | $1.34 | $1.34 | AliExpress |
-| BH1750 | Light intensity sensor | 1 | $1.47 | $1.47 | AliExpress |
-| BMI 270 | Accelerometer/Gyroscope | 1 | $4.53 | $4.53 | AliExpress |
+| BMP180 | 1 | AliExpress | $0.83 | $0.83 | [Link](https://www.aliexpress.com/item/1005002963592665.html?spm=a2g0o.cart.0.0.30cf38da4tNk5M&mp=1) |
+| RP2040 | 1 | AliExpress | $4.66 | $4.66 | [Link](https://www.aliexpress.com/item/1005008120181701.html?spm=a2g0o.cart.0.0.30cf38da4tNk5M&mp=1) |
+| INA219 | 1 | AliExpress | $1.23 | $1.23 | [Link](https://www.aliexpress.com/item/1005008562767125.html?spm=a2g0o.cart.0.0.30cf38da4tNk5M&mp=1) |
+| BH1750 | 1 | AliExpress | $1.33 | $1.33 | [Link](https://www.aliexpress.com/item/1005006389610861.html?spm=a2g0o.cart.0.0.30cf38da4tNk5M&mp=1) |
+| GY-521 | 1 | AliExpress | $1.21 | $1.21 | [Link](https://www.aliexpress.com/item/1005013120369570.html?spm=a2g0o.cart.0.0.30cf38da4tNk5M&mp=1) |
+| PCB | 1 | JLPCB | $4.00 | $4.00 | |
+| Estimated total shipping | 1 | | | $1.50 | |
+| **Total** | | | | **$14.76** | |
 
