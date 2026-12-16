@@ -24,8 +24,8 @@ NOTE: the data in the site is example data
 - Assemble and solder
 - Transfer all the code
 And then you have a fully functioning T-PAD
-note: the bmp180 driver can be found here: https://pypi.org/project/circuitpython-bmp180/#description
-note: the mpu-6050 driver can be found here: https://docs.circuitpython.org/projects/mpu6050/en/latest/
+- note: the bmp180 driver can be found here: https://pypi.org/project/circuitpython-bmp180/#description
+- note: the mpu-6050 driver can be found here: https://docs.circuitpython.org/projects/mpu6050/en/latest/
 
 # Photos
 Schematic:
